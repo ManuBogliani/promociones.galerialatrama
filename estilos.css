@@ -1,0 +1,434 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Mantenemos Montserrat para el cuerpo */
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+
+/* ===== HEADER TOP (barra negra) ===== */
+.header-top {
+    /* Color Principal: Azul Marino Profundo */
+    background-color: #1A2530;
+    color: #BDC3C7; /* Color Secundario: Plata / Gris Claro */
+    padding: 10px 20px;
+    text-align: right;
+    font-size: 0.9em;
+    /* Acento: Se usa Plata para el borde en lugar del antiguo dorado */
+    border-bottom: 2px solid #BDC3C7;
+}
+
+.header-top p {
+    margin: 5px 0;
+    font-weight: 500;
+}
+
+/* ===== HEADER PRINCIPAL ===== */
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    /* Acento: Blanco para el fondo */
+    background-color: #FFFFFF;
+    /* Sombra usando el Color Principal */
+    box-shadow: 0 2px 8px rgba(26, 37, 48, 0.1);
+    flex-wrap: wrap;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+}
+
+.gallery-title h1 {
+    font-size: 1.8em;
+    /* ¡CAMBIO DE FUENTE! */
+    font-family: 'Oswald', sans-serif;
+    color: #1A2530;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.gallery-title p {
+    font-size: 0.95em;
+    /* Color Secundario: Plata / Gris Claro (oscurecido ligeramente para mejor contraste) */
+    color: #88949D; 
+    margin: 5px 0 0 0;
+    font-style: italic;
+}
+
+/* ===== NAVEGACIÓN ===== */
+.nav-menu-horizontal {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu-horizontal a {
+    text-decoration: none;
+    color: #1A2530;
+    font-weight: 600;
+    font-size: 0.95em;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    /* ¡CAMBIO DE FUENTE! */
+    font-family: 'Oswald', sans-serif;
+}
+
+.nav-menu-horizontal a:hover {
+    /* Color de hover: Color Secundario */
+    color: #BDC3C7;
+    /* Borde de hover: Color Principal */
+    border-bottom: 2px solid #1A2530;
+}
+
+/* ===== MAIN / PROMOCIONES ===== */
+main {
+    /* Color Principal: Azul Marino Profundo (Fondo de la sección principal) */
+    background-color: #1A2530;
+}
+
+/* Panel principal de promociones */
+.promo-panel {
+    padding: 40px 20px;
+    /* Acento: Blanco para el fondo del panel */
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    margin: 20px auto 60px;
+    max-width: 1200px;
+    text-align: center;
+}
+
+.promo-panel h2 {
+    /* ¡CAMBIO DE FUENTE! */
+    font-family: 'Oswald', sans-serif;
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #1A2530;
+    letter-spacing: 1px;
+}
+
+.promo-subtitle {
+    text-align: center;
+    /* Color Secundario: Plata / Gris Claro (oscurecido ligeramente) */
+    color: #88949D;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+/* Filtro de locales */
+.promo-filter {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.promo-filter label {
+    font-weight: 600;
+    /* Color Principal: Azul Marino Profundo */
+    color: #1A2530;
+    align-self: center;
+}
+
+.store-filter {
+    padding: 10px 15px;
+    /* Borde: Color Principal */
+    border: 2px solid #1A2530;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    /* Acento: Blanco para el fondo */
+    background-color: #FFFFFF;
+    transition: all 0.3s ease;
+}
+
+.store-filter:hover {
+    /* Color de hover: Color Principal */
+    background-color: #1A2530;
+    /* Acento: Blanco para el texto en hover */
+    color: #FFFFFF;
+}
+
+/* Grid de tarjetas de promos */
+.promos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* Tarjetas de promo (renderizadas por promociones.js) */
+.promo-card {
+    /* Acento: Blanco para el fondo */
+    background: #FFFFFF;
+    border-radius: 10px;
+    overflow: hidden;
+    /* Sombra usando el Color Principal */
+    box-shadow: 0 4px 15px rgba(26, 37, 48, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.promo-card:hover {
+    transform: translateY(-8px);
+    /* Sombra de hover más pronunciada usando el Color Principal */
+    box-shadow: 0 8px 25px rgba(26, 37, 48, 0.2);
+}
+
+.promo-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    /* Color Principal: Azul Marino Profundo */
+    background-color: #1A2530;
+    /* Acento: Blanco para el texto */
+    color: #FFFFFF;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85em;
+    z-index: 10;
+    text-transform: uppercase;
+}
+
+.promo-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.promo-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.promo-store {
+    font-size: 1.4em;
+    font-weight: 700;
+    /* Color Principal: Azul Marino Profundo */
+    color: #1A2530;
+    margin: 0 0 10px 0;
+}
+
+.promo-offer {
+    font-size: 1.2em;
+    font-weight: 600;
+    /* Color Secundario: Plata / Gris Claro */
+    color: #BDC3C7;
+    margin: 0 0 10px 0;
+}
+
+.promo-text {
+    /* Color Secundario: Plata / Gris Claro (oscurecido ligeramente) */
+    color: #88949D;
+    font-size: 0.95em;
+    margin: 0 0 15px 0;
+    flex-grow: 1;
+}
+
+.promo-link {
+    display: inline-block;
+    /* Color Principal: Azul Marino Profundo */
+    background-color: #1A2530;
+    /* Acento: Blanco para el texto */
+    color: #FFFFFF;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.promo-link:hover {
+    /* Color de hover: Color Secundario (Plata / Gris Claro) */
+    background-color: #BDC3C7;
+    /* Color de texto en hover: Color Principal (para contraste) */
+    color: #1A2530;
+}
+
+/* ===== FOOTER GALERÍA ===== */
+.footer-gallery {
+    /* Color Principal: Azul Marino Profundo (Se usaba Negro) */
+    background-color: #1A2530;
+    /* Color Secundario: Plata / Gris Claro */
+    color: #BDC3C7;
+    margin-top: 60px;
+    /* Borde superior: Color Secundario */
+    border-top: 3px solid #BDC3C7;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    padding: 50px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-section h3 {
+    /* Color Secundario: Plata / Gris Claro (Se usaba dorado) */
+    color: #BDC3C7;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-section p {
+    margin: 10px 0;
+    font-size: 0.95em;
+    line-height: 1.6;
+}
+
+.footer-section i {
+    /* Color Secundario: Plata / Gris Claro (Se usaba dorado) */
+    color: #BDC3C7;
+    width: 20px;
+    margin-right: 10px;
+}
+
+.footer-logo-img {
+    width: 120px;
+    height: auto;
+}
+
+/* Redes sociales */
+.social-links {
+    display: flex;
+    gap: 20px;
+    font-size: 1.8em;
+}
+
+.social-links a {
+    /* Color Secundario: Plata / Gris Claro */
+    color: #BDC3C7;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    /* Acento: Blanco para el hover */
+    color: #FFFFFF;
+    transform: scale(1.2);
+}
+
+/* Calificaciones */
+.rating-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rating-links a {
+    /* Color Secundario: Plata / Gris Claro */
+    color: #BDC3C7;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: color 0.3s ease;
+}
+
+.rating-links a:hover {
+    /* Acento: Blanco para el hover */
+    color: #FFFFFF;
+}
+
+.rating-links i {
+    margin-right: 8px;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    /* Borde superior: Color Principal (oscurecido, para un toque de contraste) */
+    border-top: 1px solid #0E161F; 
+    /* Fondo: Color Principal (oscurecido, para un toque de contraste) */
+    background-color: #101923; 
+    font-size: 0.9em;
+}
+
+.footer-bottom p {
+    margin: 5px 0;
+}
+
+.designer {
+    /* Acento: Blanco */
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .header-flex {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-menu-horizontal {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-menu-horizontal a {
+        font-size: 0.85em;
+    }
+
+    .gallery-title h1 {
+        font-size: 1.3em;
+    }
+
+    .promo-panel {
+        margin: 10px auto 40px;
+        padding: 25px 15px;
+    }
+
+    .promo-panel h2 {
+        font-size: 1.8em;
+    }
+
+    .promo-filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .store-filter {
+        width: 100%;
+    }
+
+    .promos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+
+    .social-links {
+        font-size: 1.5em;
+    }
+}
